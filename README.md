@@ -1,2 +1,3 @@
 # Testing-demo
-Testing new Git Repo
+Testing new Git Repo.
+Author - Vandana Sinha
